@@ -6,13 +6,14 @@
 
 One kit for small checks that must not be solo repos, plus **worked flows** that compose them the way a real action does — including **gate order** (cooldown before nonce).
 
-**Code under test:** `npm test` (**9 tests**, three flows). Not wasm. Auth is string equality only. **PXJ precision is always 8.**
+**Code under test:** `npm test`. Not wasm. Auth is string equality only. **PXJ and WAX precision is always 8.** Quantity strings need the exact fractional digit count — [QUANTITY.md](QUANTITY.md).
 
 ## Learning materials
 
 | Doc | Role |
 | --- | --- |
 | [MODULES.md](MODULES.md) | Every gate, one table |
+| [QUANTITY.md](QUANTITY.md) | Parse/format, no `Number` amounts |
 | [EDUCATION.md](EDUCATION.md) | Why composition matters |
 | [WORKED-EXAMPLES.md](WORKED-EXAMPLES.md) | Exact claim / drop / sequenced numbers |
 | [TIPS.md](TIPS.md) | Where new gates land |
@@ -22,7 +23,7 @@ One kit for small checks that must not be solo repos, plus **worked flows** that
 
 ## Modules (`src/`)
 
-name · auth · math · quantity (**PXJ@8**) · range · hex · latch · cooldown · nonce · allowlist · window · seen · batch · counter · bps · version
+name · auth · math · quantity (**PXJ@8** / **WAX@8** parse+format) · range · hex · latch · cooldown · nonce · allowlist · window · seen · batch · counter · bps · version
 
 ## Flows (`flows/`)
 
