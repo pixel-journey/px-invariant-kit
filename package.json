@@ -5,7 +5,7 @@
   "type": "module",
   "description": "Cohesive educational kit: shared contract checks plus worked flows. Extend this repo; do not open a new repo per check.",
   "scripts": {
-    "test": "node --experimental-strip-types --test flows/*.test.ts"
+    "test": "node --experimental-strip-types --test flows/*.test.ts src/*.test.ts"
   },
   "engines": {
     "node": ">=20"
