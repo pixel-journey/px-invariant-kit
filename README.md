@@ -6,6 +6,8 @@
 
 One kit for small checks that must not be solo repos, plus **worked flows** that compose them the way a real action does — including **gate order** (cooldown before nonce).
 
+A window from `100` to `142` still includes `141` and already excludes `142`. A `5000` bps fee on stakes of `2` and `3` is `1` in both cases. A stake of `1` pays `0`. [END-IS-OUT.md](END-IS-OUT.md).
+
 **Code under test:** `npm test`. Not wasm. Auth is string equality only. **PXJ and WAX precision is always 8.** Quantity strings need the exact fractional digit count — [QUANTITY.md](QUANTITY.md). Names may include dots under Antelope rules — [ACCOUNT-CREATE.md](ACCOUNT-CREATE.md).
 
 ## Learning materials
